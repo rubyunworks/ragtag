@@ -4,6 +4,11 @@
 [![Build Status](https://secure.travis-ci.org/rubyworks/ragtag.png)](http://travis-ci.org/rubyworks/ragtag)
 [![Issues](https://img.shields.io/github/issues-raw/rubyworks/ragtag.svg)](https://github.com/rubyworks/ragtag/issues)
 
+> **This project is retired.** Attribute-based templates found their home
+> elsewhere, in the likes of Thymeleaf, Vue and Alpine.js, while Ruby
+> settled on ERB, Haml and Slim. RagTag still worked with Nokogiri on
+> Ruby 3.4 when it was retired. The code remains here for reference.
+
 RagTag is a Ruby-based template attribute lanaguage (TAL).
 Yea, it's an acronym. Don't blame me, blame those Zope people! :wink:
 
